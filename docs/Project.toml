@@ -1,0 +1,3 @@
+[deps]
+DigitalPredistortion = "ea49f309-6cdd-43bd-be47-5a909fc13f73"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
